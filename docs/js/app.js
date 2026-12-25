@@ -452,6 +452,7 @@ const NAV = [
   { route: '/settings', icon: 'sliders', label: 'Settings' },
   { section: 'Daily Operations' },
   { route: '/pending-tasks', icon: 'list', label: 'BMS Operations Board' },
+  { route: '/daily-operations/incidents', icon: 'alert', label: 'BMS Incident Management' },
   { route: '/daily-operations/fcu-extension', icon: 'check', label: 'Tenant FCU Extension' },
   { route: '/daily-operations/base-schedule', icon: 'list', label: 'BMS Base Schedule' },
   { section: 'Overtime Management' },
@@ -513,6 +514,7 @@ const routes = [
   { rx: /^\/daily-operations\/fcu-extension$/, title: 'Tenant FCU Extension', render: () => window.BMSFcuExtension.render() },
   { rx: /^\/overtime$/, title: 'Overtime Management', render: renderOvertimeModule },
   { rx: /^\/pending-tasks$/, title: 'BMS Operations Board', render: () => window.BMSPendingTasks.render() },
+  { rx: /^\/daily-operations\/incidents$/, title: 'BMS Incident Management', render: () => window.BMSIncidentModule.render() },
   {
     rx: /^\/daily-operations\/base-schedule$/,
     title: 'BMS Base Schedule',
